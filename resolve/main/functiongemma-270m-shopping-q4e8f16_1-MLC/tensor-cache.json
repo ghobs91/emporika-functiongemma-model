@@ -1,0 +1,3537 @@
+{
+    "metadata": {
+        "ParamSize": 327,
+        "ParamBytes": 201020672.0,
+        "BitsPerParam": 5.998419683392401
+    },
+    "records": [
+        {
+            "dataPath": "params_shard_0.bin",
+            "format": "raw-shard",
+            "nbytes": 83886080,
+            "records": [
+                {
+                    "name": "language_model.model.embed_tokens.q_weight",
+                    "shape": [
+                        262144,
+                        80
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 83886080,
+                    "byteOffset": 0
+                }
+            ],
+            "md5sum": "98b9fb24e9cdc7fd1d0aed7ebc994057"
+        },
+        {
+            "dataPath": "params_shard_1.bin",
+            "format": "raw-shard",
+            "nbytes": 33314816,
+            "records": [
+                {
+                    "name": "language_model.model.embed_tokens.q_scale",
+                    "shape": [
+                        262144,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10485760,
+                    "byteOffset": 0
+                },
+                {
+                    "name": "language_model.model.layers.0.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 10485760
+                },
+                {
+                    "name": "language_model.model.layers.0.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 10487040
+                },
+                {
+                    "name": "language_model.model.layers.0.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 11797760
+                },
+                {
+                    "name": "language_model.model.layers.0.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 11879680
+                },
+                {
+                    "name": "language_model.model.layers.0.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 14501120
+                },
+                {
+                    "name": "language_model.model.layers.0.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 14664960
+                },
+                {
+                    "name": "language_model.model.layers.0.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 14666240
+                },
+                {
+                    "name": "language_model.model.layers.0.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 14667520
+                },
+                {
+                    "name": "language_model.model.layers.0.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 14668800
+                },
+                {
+                    "name": "language_model.model.layers.0.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 14669312
+                },
+                {
+                    "name": "language_model.model.layers.0.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 14833152
+                },
+                {
+                    "name": "language_model.model.layers.0.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 14843392
+                },
+                {
+                    "name": "language_model.model.layers.0.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 15498752
+                },
+                {
+                    "name": "language_model.model.layers.0.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 15539712
+                },
+                {
+                    "name": "language_model.model.layers.0.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 15540224
+                },
+                {
+                    "name": "language_model.model.layers.0.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 16195584
+                },
+                {
+                    "name": "language_model.model.layers.0.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 16236544
+                },
+                {
+                    "name": "language_model.model.layers.0.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 16400384
+                },
+                {
+                    "name": "language_model.model.layers.1.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 16410624
+                },
+                {
+                    "name": "language_model.model.layers.1.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 16411904
+                },
+                {
+                    "name": "language_model.model.layers.1.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 17722624
+                },
+                {
+                    "name": "language_model.model.layers.1.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 17804544
+                },
+                {
+                    "name": "language_model.model.layers.1.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 20425984
+                },
+                {
+                    "name": "language_model.model.layers.1.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 20589824
+                },
+                {
+                    "name": "language_model.model.layers.1.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 20591104
+                },
+                {
+                    "name": "language_model.model.layers.1.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 20592384
+                },
+                {
+                    "name": "language_model.model.layers.1.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 20593664
+                },
+                {
+                    "name": "language_model.model.layers.1.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 20594176
+                },
+                {
+                    "name": "language_model.model.layers.1.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 20758016
+                },
+                {
+                    "name": "language_model.model.layers.1.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 20768256
+                },
+                {
+                    "name": "language_model.model.layers.1.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 21423616
+                },
+                {
+                    "name": "language_model.model.layers.1.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 21464576
+                },
+                {
+                    "name": "language_model.model.layers.1.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 21465088
+                },
+                {
+                    "name": "language_model.model.layers.1.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 22120448
+                },
+                {
+                    "name": "language_model.model.layers.1.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 22161408
+                },
+                {
+                    "name": "language_model.model.layers.1.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 22325248
+                },
+                {
+                    "name": "language_model.model.layers.10.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 22335488
+                },
+                {
+                    "name": "language_model.model.layers.10.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 22336768
+                },
+                {
+                    "name": "language_model.model.layers.10.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 23647488
+                },
+                {
+                    "name": "language_model.model.layers.10.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 23729408
+                },
+                {
+                    "name": "language_model.model.layers.10.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 26350848
+                },
+                {
+                    "name": "language_model.model.layers.10.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 26514688
+                },
+                {
+                    "name": "language_model.model.layers.10.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 26515968
+                },
+                {
+                    "name": "language_model.model.layers.10.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 26517248
+                },
+                {
+                    "name": "language_model.model.layers.10.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 26518528
+                },
+                {
+                    "name": "language_model.model.layers.10.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 26519040
+                },
+                {
+                    "name": "language_model.model.layers.10.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 26682880
+                },
+                {
+                    "name": "language_model.model.layers.10.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 26693120
+                },
+                {
+                    "name": "language_model.model.layers.10.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 27348480
+                },
+                {
+                    "name": "language_model.model.layers.10.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 27389440
+                },
+                {
+                    "name": "language_model.model.layers.10.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 27389952
+                },
+                {
+                    "name": "language_model.model.layers.10.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 28045312
+                },
+                {
+                    "name": "language_model.model.layers.10.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 28086272
+                },
+                {
+                    "name": "language_model.model.layers.10.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 28250112
+                },
+                {
+                    "name": "language_model.model.layers.11.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 28260352
+                },
+                {
+                    "name": "language_model.model.layers.11.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 28261632
+                },
+                {
+                    "name": "language_model.model.layers.11.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 29572352
+                },
+                {
+                    "name": "language_model.model.layers.11.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 29654272
+                },
+                {
+                    "name": "language_model.model.layers.11.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 32275712
+                },
+                {
+                    "name": "language_model.model.layers.11.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 32439552
+                },
+                {
+                    "name": "language_model.model.layers.11.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 32440832
+                },
+                {
+                    "name": "language_model.model.layers.11.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 32442112
+                },
+                {
+                    "name": "language_model.model.layers.11.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 32443392
+                },
+                {
+                    "name": "language_model.model.layers.11.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 32443904
+                },
+                {
+                    "name": "language_model.model.layers.11.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 32607744
+                },
+                {
+                    "name": "language_model.model.layers.11.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 32617984
+                },
+                {
+                    "name": "language_model.model.layers.11.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 33273344
+                },
+                {
+                    "name": "language_model.model.layers.11.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 33314304
+                }
+            ],
+            "md5sum": "f6847b5b164582a3ddc643a91c2abbd1"
+        },
+        {
+            "dataPath": "params_shard_2.bin",
+            "format": "raw-shard",
+            "nbytes": 31888640,
+            "records": [
+                {
+                    "name": "language_model.model.layers.11.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 0
+                },
+                {
+                    "name": "language_model.model.layers.11.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 655360
+                },
+                {
+                    "name": "language_model.model.layers.11.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 696320
+                },
+                {
+                    "name": "language_model.model.layers.11.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 860160
+                },
+                {
+                    "name": "language_model.model.layers.12.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 870400
+                },
+                {
+                    "name": "language_model.model.layers.12.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 871680
+                },
+                {
+                    "name": "language_model.model.layers.12.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 2182400
+                },
+                {
+                    "name": "language_model.model.layers.12.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 2264320
+                },
+                {
+                    "name": "language_model.model.layers.12.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 4885760
+                },
+                {
+                    "name": "language_model.model.layers.12.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 5049600
+                },
+                {
+                    "name": "language_model.model.layers.12.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 5050880
+                },
+                {
+                    "name": "language_model.model.layers.12.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 5052160
+                },
+                {
+                    "name": "language_model.model.layers.12.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 5053440
+                },
+                {
+                    "name": "language_model.model.layers.12.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 5053952
+                },
+                {
+                    "name": "language_model.model.layers.12.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 5217792
+                },
+                {
+                    "name": "language_model.model.layers.12.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 5228032
+                },
+                {
+                    "name": "language_model.model.layers.12.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 5883392
+                },
+                {
+                    "name": "language_model.model.layers.12.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 5924352
+                },
+                {
+                    "name": "language_model.model.layers.12.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 5924864
+                },
+                {
+                    "name": "language_model.model.layers.12.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 6580224
+                },
+                {
+                    "name": "language_model.model.layers.12.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 6621184
+                },
+                {
+                    "name": "language_model.model.layers.12.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 6785024
+                },
+                {
+                    "name": "language_model.model.layers.13.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 6795264
+                },
+                {
+                    "name": "language_model.model.layers.13.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 6796544
+                },
+                {
+                    "name": "language_model.model.layers.13.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 8107264
+                },
+                {
+                    "name": "language_model.model.layers.13.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 8189184
+                },
+                {
+                    "name": "language_model.model.layers.13.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 10810624
+                },
+                {
+                    "name": "language_model.model.layers.13.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 10974464
+                },
+                {
+                    "name": "language_model.model.layers.13.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 10975744
+                },
+                {
+                    "name": "language_model.model.layers.13.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 10977024
+                },
+                {
+                    "name": "language_model.model.layers.13.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 10978304
+                },
+                {
+                    "name": "language_model.model.layers.13.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 10978816
+                },
+                {
+                    "name": "language_model.model.layers.13.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 11142656
+                },
+                {
+                    "name": "language_model.model.layers.13.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 11152896
+                },
+                {
+                    "name": "language_model.model.layers.13.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 11808256
+                },
+                {
+                    "name": "language_model.model.layers.13.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 11849216
+                },
+                {
+                    "name": "language_model.model.layers.13.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 11849728
+                },
+                {
+                    "name": "language_model.model.layers.13.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 12505088
+                },
+                {
+                    "name": "language_model.model.layers.13.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 12546048
+                },
+                {
+                    "name": "language_model.model.layers.13.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 12709888
+                },
+                {
+                    "name": "language_model.model.layers.14.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 12720128
+                },
+                {
+                    "name": "language_model.model.layers.14.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 12721408
+                },
+                {
+                    "name": "language_model.model.layers.14.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 14032128
+                },
+                {
+                    "name": "language_model.model.layers.14.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 14114048
+                },
+                {
+                    "name": "language_model.model.layers.14.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 16735488
+                },
+                {
+                    "name": "language_model.model.layers.14.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 16899328
+                },
+                {
+                    "name": "language_model.model.layers.14.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 16900608
+                },
+                {
+                    "name": "language_model.model.layers.14.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 16901888
+                },
+                {
+                    "name": "language_model.model.layers.14.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 16903168
+                },
+                {
+                    "name": "language_model.model.layers.14.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 16903680
+                },
+                {
+                    "name": "language_model.model.layers.14.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 17067520
+                },
+                {
+                    "name": "language_model.model.layers.14.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 17077760
+                },
+                {
+                    "name": "language_model.model.layers.14.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 17733120
+                },
+                {
+                    "name": "language_model.model.layers.14.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 17774080
+                },
+                {
+                    "name": "language_model.model.layers.14.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 17774592
+                },
+                {
+                    "name": "language_model.model.layers.14.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 18429952
+                },
+                {
+                    "name": "language_model.model.layers.14.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 18470912
+                },
+                {
+                    "name": "language_model.model.layers.14.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 18634752
+                },
+                {
+                    "name": "language_model.model.layers.15.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 18644992
+                },
+                {
+                    "name": "language_model.model.layers.15.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 18646272
+                },
+                {
+                    "name": "language_model.model.layers.15.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 19956992
+                },
+                {
+                    "name": "language_model.model.layers.15.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 20038912
+                },
+                {
+                    "name": "language_model.model.layers.15.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 22660352
+                },
+                {
+                    "name": "language_model.model.layers.15.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 22824192
+                },
+                {
+                    "name": "language_model.model.layers.15.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 22825472
+                },
+                {
+                    "name": "language_model.model.layers.15.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 22826752
+                },
+                {
+                    "name": "language_model.model.layers.15.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 22828032
+                },
+                {
+                    "name": "language_model.model.layers.15.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 22828544
+                },
+                {
+                    "name": "language_model.model.layers.15.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 22992384
+                },
+                {
+                    "name": "language_model.model.layers.15.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 23002624
+                },
+                {
+                    "name": "language_model.model.layers.15.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 23657984
+                },
+                {
+                    "name": "language_model.model.layers.15.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 23698944
+                },
+                {
+                    "name": "language_model.model.layers.15.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 23699456
+                },
+                {
+                    "name": "language_model.model.layers.15.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 24354816
+                },
+                {
+                    "name": "language_model.model.layers.15.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 24395776
+                },
+                {
+                    "name": "language_model.model.layers.15.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 24559616
+                },
+                {
+                    "name": "language_model.model.layers.16.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 24569856
+                },
+                {
+                    "name": "language_model.model.layers.16.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 24571136
+                },
+                {
+                    "name": "language_model.model.layers.16.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 25881856
+                },
+                {
+                    "name": "language_model.model.layers.16.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 25963776
+                },
+                {
+                    "name": "language_model.model.layers.16.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 28585216
+                },
+                {
+                    "name": "language_model.model.layers.16.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 28749056
+                },
+                {
+                    "name": "language_model.model.layers.16.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 28750336
+                },
+                {
+                    "name": "language_model.model.layers.16.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 28751616
+                },
+                {
+                    "name": "language_model.model.layers.16.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 28752896
+                },
+                {
+                    "name": "language_model.model.layers.16.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 28753408
+                },
+                {
+                    "name": "language_model.model.layers.16.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 28917248
+                },
+                {
+                    "name": "language_model.model.layers.16.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 28927488
+                },
+                {
+                    "name": "language_model.model.layers.16.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 29582848
+                },
+                {
+                    "name": "language_model.model.layers.16.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 29623808
+                },
+                {
+                    "name": "language_model.model.layers.16.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 29624320
+                },
+                {
+                    "name": "language_model.model.layers.16.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 30279680
+                },
+                {
+                    "name": "language_model.model.layers.16.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 30320640
+                },
+                {
+                    "name": "language_model.model.layers.16.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 30484480
+                },
+                {
+                    "name": "language_model.model.layers.17.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 30494720
+                },
+                {
+                    "name": "language_model.model.layers.17.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 30496000
+                },
+                {
+                    "name": "language_model.model.layers.17.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 31806720
+                }
+            ],
+            "md5sum": "1317c7ce4dfc0b0454102eec34046098"
+        },
+        {
+            "dataPath": "params_shard_3.bin",
+            "format": "raw-shard",
+            "nbytes": 33284864,
+            "records": [
+                {
+                    "name": "language_model.model.layers.17.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 0
+                },
+                {
+                    "name": "language_model.model.layers.17.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 2621440
+                },
+                {
+                    "name": "language_model.model.layers.17.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 2785280
+                },
+                {
+                    "name": "language_model.model.layers.17.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 2786560
+                },
+                {
+                    "name": "language_model.model.layers.17.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 2787840
+                },
+                {
+                    "name": "language_model.model.layers.17.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 2789120
+                },
+                {
+                    "name": "language_model.model.layers.17.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 2789632
+                },
+                {
+                    "name": "language_model.model.layers.17.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 2953472
+                },
+                {
+                    "name": "language_model.model.layers.17.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 2963712
+                },
+                {
+                    "name": "language_model.model.layers.17.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 3619072
+                },
+                {
+                    "name": "language_model.model.layers.17.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 3660032
+                },
+                {
+                    "name": "language_model.model.layers.17.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 3660544
+                },
+                {
+                    "name": "language_model.model.layers.17.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 4315904
+                },
+                {
+                    "name": "language_model.model.layers.17.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 4356864
+                },
+                {
+                    "name": "language_model.model.layers.17.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 4520704
+                },
+                {
+                    "name": "language_model.model.layers.2.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 4530944
+                },
+                {
+                    "name": "language_model.model.layers.2.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 4532224
+                },
+                {
+                    "name": "language_model.model.layers.2.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 5842944
+                },
+                {
+                    "name": "language_model.model.layers.2.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 5924864
+                },
+                {
+                    "name": "language_model.model.layers.2.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 8546304
+                },
+                {
+                    "name": "language_model.model.layers.2.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 8710144
+                },
+                {
+                    "name": "language_model.model.layers.2.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 8711424
+                },
+                {
+                    "name": "language_model.model.layers.2.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 8712704
+                },
+                {
+                    "name": "language_model.model.layers.2.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 8713984
+                },
+                {
+                    "name": "language_model.model.layers.2.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 8714496
+                },
+                {
+                    "name": "language_model.model.layers.2.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 8878336
+                },
+                {
+                    "name": "language_model.model.layers.2.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 8888576
+                },
+                {
+                    "name": "language_model.model.layers.2.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 9543936
+                },
+                {
+                    "name": "language_model.model.layers.2.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 9584896
+                },
+                {
+                    "name": "language_model.model.layers.2.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 9585408
+                },
+                {
+                    "name": "language_model.model.layers.2.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 10240768
+                },
+                {
+                    "name": "language_model.model.layers.2.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 10281728
+                },
+                {
+                    "name": "language_model.model.layers.2.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 10445568
+                },
+                {
+                    "name": "language_model.model.layers.3.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 10455808
+                },
+                {
+                    "name": "language_model.model.layers.3.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 10457088
+                },
+                {
+                    "name": "language_model.model.layers.3.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 11767808
+                },
+                {
+                    "name": "language_model.model.layers.3.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 11849728
+                },
+                {
+                    "name": "language_model.model.layers.3.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 14471168
+                },
+                {
+                    "name": "language_model.model.layers.3.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 14635008
+                },
+                {
+                    "name": "language_model.model.layers.3.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 14636288
+                },
+                {
+                    "name": "language_model.model.layers.3.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 14637568
+                },
+                {
+                    "name": "language_model.model.layers.3.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 14638848
+                },
+                {
+                    "name": "language_model.model.layers.3.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 14639360
+                },
+                {
+                    "name": "language_model.model.layers.3.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 14803200
+                },
+                {
+                    "name": "language_model.model.layers.3.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 14813440
+                },
+                {
+                    "name": "language_model.model.layers.3.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 15468800
+                },
+                {
+                    "name": "language_model.model.layers.3.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 15509760
+                },
+                {
+                    "name": "language_model.model.layers.3.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 15510272
+                },
+                {
+                    "name": "language_model.model.layers.3.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 16165632
+                },
+                {
+                    "name": "language_model.model.layers.3.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 16206592
+                },
+                {
+                    "name": "language_model.model.layers.3.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 16370432
+                },
+                {
+                    "name": "language_model.model.layers.4.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 16380672
+                },
+                {
+                    "name": "language_model.model.layers.4.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 16381952
+                },
+                {
+                    "name": "language_model.model.layers.4.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 17692672
+                },
+                {
+                    "name": "language_model.model.layers.4.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 17774592
+                },
+                {
+                    "name": "language_model.model.layers.4.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 20396032
+                },
+                {
+                    "name": "language_model.model.layers.4.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 20559872
+                },
+                {
+                    "name": "language_model.model.layers.4.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 20561152
+                },
+                {
+                    "name": "language_model.model.layers.4.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 20562432
+                },
+                {
+                    "name": "language_model.model.layers.4.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 20563712
+                },
+                {
+                    "name": "language_model.model.layers.4.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 20564224
+                },
+                {
+                    "name": "language_model.model.layers.4.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 20728064
+                },
+                {
+                    "name": "language_model.model.layers.4.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 20738304
+                },
+                {
+                    "name": "language_model.model.layers.4.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 21393664
+                },
+                {
+                    "name": "language_model.model.layers.4.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 21434624
+                },
+                {
+                    "name": "language_model.model.layers.4.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 21435136
+                },
+                {
+                    "name": "language_model.model.layers.4.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 22090496
+                },
+                {
+                    "name": "language_model.model.layers.4.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 22131456
+                },
+                {
+                    "name": "language_model.model.layers.4.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 22295296
+                },
+                {
+                    "name": "language_model.model.layers.5.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 22305536
+                },
+                {
+                    "name": "language_model.model.layers.5.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 22306816
+                },
+                {
+                    "name": "language_model.model.layers.5.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 23617536
+                },
+                {
+                    "name": "language_model.model.layers.5.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 23699456
+                },
+                {
+                    "name": "language_model.model.layers.5.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 26320896
+                },
+                {
+                    "name": "language_model.model.layers.5.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 26484736
+                },
+                {
+                    "name": "language_model.model.layers.5.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 26486016
+                },
+                {
+                    "name": "language_model.model.layers.5.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 26487296
+                },
+                {
+                    "name": "language_model.model.layers.5.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 26488576
+                },
+                {
+                    "name": "language_model.model.layers.5.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 26489088
+                },
+                {
+                    "name": "language_model.model.layers.5.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 26652928
+                },
+                {
+                    "name": "language_model.model.layers.5.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 26663168
+                },
+                {
+                    "name": "language_model.model.layers.5.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 27318528
+                },
+                {
+                    "name": "language_model.model.layers.5.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 27359488
+                },
+                {
+                    "name": "language_model.model.layers.5.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 27360000
+                },
+                {
+                    "name": "language_model.model.layers.5.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 28015360
+                },
+                {
+                    "name": "language_model.model.layers.5.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 28056320
+                },
+                {
+                    "name": "language_model.model.layers.5.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 28220160
+                },
+                {
+                    "name": "language_model.model.layers.6.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 28230400
+                },
+                {
+                    "name": "language_model.model.layers.6.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 28231680
+                },
+                {
+                    "name": "language_model.model.layers.6.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 29542400
+                },
+                {
+                    "name": "language_model.model.layers.6.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 29624320
+                },
+                {
+                    "name": "language_model.model.layers.6.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 32245760
+                },
+                {
+                    "name": "language_model.model.layers.6.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 32409600
+                },
+                {
+                    "name": "language_model.model.layers.6.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 32410880
+                },
+                {
+                    "name": "language_model.model.layers.6.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 32412160
+                },
+                {
+                    "name": "language_model.model.layers.6.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 32413440
+                },
+                {
+                    "name": "language_model.model.layers.6.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 32413952
+                },
+                {
+                    "name": "language_model.model.layers.6.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 32577792
+                },
+                {
+                    "name": "language_model.model.layers.6.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 32588032
+                },
+                {
+                    "name": "language_model.model.layers.6.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 33243392
+                },
+                {
+                    "name": "language_model.model.layers.6.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 33284352
+                }
+            ],
+            "md5sum": "ea47eab7c56a281904171656594244ae"
+        },
+        {
+            "dataPath": "params_shard_4.bin",
+            "format": "raw-shard",
+            "nbytes": 18646272,
+            "records": [
+                {
+                    "name": "language_model.model.layers.6.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 0
+                },
+                {
+                    "name": "language_model.model.layers.6.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 655360
+                },
+                {
+                    "name": "language_model.model.layers.6.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 696320
+                },
+                {
+                    "name": "language_model.model.layers.6.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 860160
+                },
+                {
+                    "name": "language_model.model.layers.7.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 870400
+                },
+                {
+                    "name": "language_model.model.layers.7.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 871680
+                },
+                {
+                    "name": "language_model.model.layers.7.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 2182400
+                },
+                {
+                    "name": "language_model.model.layers.7.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 2264320
+                },
+                {
+                    "name": "language_model.model.layers.7.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 4885760
+                },
+                {
+                    "name": "language_model.model.layers.7.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 5049600
+                },
+                {
+                    "name": "language_model.model.layers.7.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 5050880
+                },
+                {
+                    "name": "language_model.model.layers.7.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 5052160
+                },
+                {
+                    "name": "language_model.model.layers.7.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 5053440
+                },
+                {
+                    "name": "language_model.model.layers.7.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 5053952
+                },
+                {
+                    "name": "language_model.model.layers.7.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 5217792
+                },
+                {
+                    "name": "language_model.model.layers.7.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 5228032
+                },
+                {
+                    "name": "language_model.model.layers.7.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 5883392
+                },
+                {
+                    "name": "language_model.model.layers.7.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 5924352
+                },
+                {
+                    "name": "language_model.model.layers.7.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 5924864
+                },
+                {
+                    "name": "language_model.model.layers.7.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 6580224
+                },
+                {
+                    "name": "language_model.model.layers.7.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 6621184
+                },
+                {
+                    "name": "language_model.model.layers.7.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 6785024
+                },
+                {
+                    "name": "language_model.model.layers.8.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 6795264
+                },
+                {
+                    "name": "language_model.model.layers.8.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 6796544
+                },
+                {
+                    "name": "language_model.model.layers.8.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 8107264
+                },
+                {
+                    "name": "language_model.model.layers.8.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 8189184
+                },
+                {
+                    "name": "language_model.model.layers.8.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 10810624
+                },
+                {
+                    "name": "language_model.model.layers.8.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 10974464
+                },
+                {
+                    "name": "language_model.model.layers.8.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 10975744
+                },
+                {
+                    "name": "language_model.model.layers.8.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 10977024
+                },
+                {
+                    "name": "language_model.model.layers.8.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 10978304
+                },
+                {
+                    "name": "language_model.model.layers.8.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 10978816
+                },
+                {
+                    "name": "language_model.model.layers.8.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 11142656
+                },
+                {
+                    "name": "language_model.model.layers.8.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 11152896
+                },
+                {
+                    "name": "language_model.model.layers.8.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 11808256
+                },
+                {
+                    "name": "language_model.model.layers.8.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 11849216
+                },
+                {
+                    "name": "language_model.model.layers.8.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 11849728
+                },
+                {
+                    "name": "language_model.model.layers.8.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 12505088
+                },
+                {
+                    "name": "language_model.model.layers.8.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 12546048
+                },
+                {
+                    "name": "language_model.model.layers.8.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 12709888
+                },
+                {
+                    "name": "language_model.model.layers.9.input_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 12720128
+                },
+                {
+                    "name": "language_model.model.layers.9.mlp.down_proj.q_weight",
+                    "shape": [
+                        640,
+                        512
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1310720,
+                    "byteOffset": 12721408
+                },
+                {
+                    "name": "language_model.model.layers.9.mlp.down_proj.q_scale",
+                    "shape": [
+                        640,
+                        64
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 81920,
+                    "byteOffset": 14032128
+                },
+                {
+                    "name": "language_model.model.layers.9.mlp.gate_up_proj.q_weight",
+                    "shape": [
+                        4096,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 2621440,
+                    "byteOffset": 14114048
+                },
+                {
+                    "name": "language_model.model.layers.9.mlp.gate_up_proj.q_scale",
+                    "shape": [
+                        4096,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 16735488
+                },
+                {
+                    "name": "language_model.model.layers.9.post_attention_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 16899328
+                },
+                {
+                    "name": "language_model.model.layers.9.post_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 16900608
+                },
+                {
+                    "name": "language_model.model.layers.9.pre_feedforward_layernorm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 16901888
+                },
+                {
+                    "name": "language_model.model.layers.9.self_attn.k_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 16903168
+                },
+                {
+                    "name": "language_model.model.layers.9.self_attn.k_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 16903680
+                },
+                {
+                    "name": "language_model.model.layers.9.self_attn.k_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 17067520
+                },
+                {
+                    "name": "language_model.model.layers.9.self_attn.o_proj.q_weight",
+                    "shape": [
+                        640,
+                        256
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 17077760
+                },
+                {
+                    "name": "language_model.model.layers.9.self_attn.o_proj.q_scale",
+                    "shape": [
+                        640,
+                        32
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 17733120
+                },
+                {
+                    "name": "language_model.model.layers.9.self_attn.q_norm.weight",
+                    "shape": [
+                        256
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 512,
+                    "byteOffset": 17774080
+                },
+                {
+                    "name": "language_model.model.layers.9.self_attn.q_proj.q_weight",
+                    "shape": [
+                        1024,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 655360,
+                    "byteOffset": 17774592
+                },
+                {
+                    "name": "language_model.model.layers.9.self_attn.q_proj.q_scale",
+                    "shape": [
+                        1024,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 40960,
+                    "byteOffset": 18429952
+                },
+                {
+                    "name": "language_model.model.layers.9.self_attn.v_proj.q_weight",
+                    "shape": [
+                        256,
+                        160
+                    ],
+                    "dtype": "uint32",
+                    "format": "f32-to-bf16",
+                    "nbytes": 163840,
+                    "byteOffset": 18470912
+                },
+                {
+                    "name": "language_model.model.layers.9.self_attn.v_proj.q_scale",
+                    "shape": [
+                        256,
+                        20
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 10240,
+                    "byteOffset": 18634752
+                },
+                {
+                    "name": "language_model.model.norm.weight",
+                    "shape": [
+                        640
+                    ],
+                    "dtype": "float16",
+                    "format": "f32-to-bf16",
+                    "nbytes": 1280,
+                    "byteOffset": 18644992
+                }
+            ],
+            "md5sum": "ccf3bec65fba641e85c5611b2b40f38a"
+        }
+    ]
+}
